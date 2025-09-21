@@ -1,0 +1,74 @@
+<form [formGroup]="fg" (ngSubmit)="addEmployee()">
+    <div>
+        <label>Username: </label>
+        <input type="text" placeholder="Enter username" formControlName="username">
+        <div *ngIf="fg.get('username')?.invalid && (fg.get('username')?.dirty || fg.get('username')?.touched)">
+            <small *ngIf="fg.get('username')?.hasError('required')">
+                Username is required
+            </small>
+            <small *ngIf="fg.get('username')?.hasError('minlength')">
+                Username min length should be 8
+            </small>
+            <small *ngIf="fg.get('username')?.hasError('maxlength')">
+                Username max length should be 15
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Mobile: </label>
+        <input type="text" placeholder="Enter mobile no" formControlName="mobile">
+        <div *ngIf="fg.get('mobile')?.invalid && (fg.get('mobile')?.dirty || fg.get('mobile')?.touched)">
+            <small *ngIf="fg.get('mobile')?.hasError('required')">
+                Mobile No. is required
+            </small>
+            <small *ngIf="fg.get('mobile')?.hasError('pattern')">
+                Mobile No. should follow required pattern
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Email: </label>
+        <input type="text" placeholder="Enter email" formControlName="email">
+        <div *ngIf="fg.get('email')?.invalid && (fg.get('email')?.dirty || fg.get('email')?.touched)">
+            <small *ngIf="fg.get('email')?.hasError('required')">
+                Email is required
+            </small>
+            <small *ngIf="fg.get('email')?.hasError('pattern')">
+                Email must follow required pattern
+            </small>
+        </div>
+    </div>
+    <div>
+        <label>Date Of Birth: </label>
+        <input type="text" placeholder="Enter DOB" formControlName="dateofbirth">
+        <div *ngIf="fg.get('dateofbirth')?.invalid && (fg.get('dateofbirth')?.dirty || fg.get('dateofbirth')?.touched)">
+            <small *ngIf="fg.get('dateofbirth')?.hasError('required')">
+                Date of Birth is required
+            </small>
+            <small *ngIf="fg.get('dateofbirth')?.hasError('invalidDate')">
+                Date of Birth is invalid
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Salary: </label>
+        <input type="number" placeholder="Enter salary" formControlName="salary">
+        <div *ngIf="fg.get('salary')?.invalid && (fg.get('salary')?.dirty || fg.get('salary')?.touched)">
+            <small *ngIf="fg.get('salary')?.hasError('required')">
+                Salary is required
+            </small>
+            <small *ngIf="fg.get('salary')?.hasError('invalidSal')">
+                Invalid Salary
+            </small>
+        </div>
+    </div>  
+
+    <input type="submit" [disabled]="fg.invalid" value="Register">
+</form>
+
+<div>
+    <p *ngIf="success">Employee added successfully!</p>
+</div>

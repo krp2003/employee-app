@@ -1,0 +1,25 @@
+<hr>
+<label>Search: </label>
+<input type="text" (input)="searchValue($event)" placeholder="Enter id OR username">
+<br>
+<br>
+<table>
+    <tr>
+        <th>Username</th>
+        <th>Mobile</th>
+        <th>Email</th>
+        <th>Date Of Birth</th>
+        <th>Salary</th>
+        <th colspan="3">Action</th>
+    </tr>
+    <tr *ngFor="let e of finalData$ | async">
+        <td>{{e.username}}</td>
+        <td>{{e.mobile}}</td>
+        <td>{{e.email}}</td>
+        <td>{{e.dateofbirth}}</td>
+        <td>{{e.salary}}</td>
+        <td><a routerLink="/viewById/{{e.id}}">View</a></td>
+        <td><a routerLink="/updateEmployee/{{e.id}}">Update</a></td>
+        <td><input type="button" (click)="deleteRecord(e.id)" value="Delete"></td>
+    </tr>
+</table>

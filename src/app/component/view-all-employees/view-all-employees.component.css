@@ -1,0 +1,13 @@
+table {
+    border-collapse: collapse;
+    border: 0.5px groove #000;
+    width: 100%;
+}
+
+tr th, tr td {
+    border: 0.5px groove #000;
+}
+
+a {
+    text-decoration: none;
+}

@@ -1,0 +1,244 @@
+{
+  "students": [
+    {
+      "id": "4632",
+      "username": "kunalpatil",
+      "mobile": "8498982489",
+      "email": "kunal@email.com",
+      "dateofbirth": "2003-11-14",
+      "salary": 25000
+    },
+    {
+      "id": "e3bc",
+      "username": "johndoe25",
+      "mobile": "7485746892",
+      "email": "johndoe@email.com",
+      "dateofbirth": "2000-06-24",
+      "salary": 50000
+    },
+    {
+      "id": "a1d2",
+      "username": "janesmith",
+      "mobile": "9876543210",
+      "email": "janesmith@email.com",
+      "dateofbirth": "1998-03-15",
+      "salary": 52000
+    },
+    {
+      "id": "b2e3",
+      "username": "mikebrown",
+      "mobile": "9123456789",
+      "email": "mikebrown@email.com",
+      "dateofbirth": "1995-11-22",
+      "salary": 48000
+    },
+    {
+      "id": "c3f4",
+      "username": "emilywhite",
+      "mobile": "9988776655",
+      "email": "emilywhite@email.com",
+      "dateofbirth": "1999-07-30",
+      "salary": 51000
+    },
+    {
+      "id": "d4g5",
+      "username": "alexgreen",
+      "mobile": "8877665544",
+      "email": "alexgreen@email.com",
+      "dateofbirth": "2001-01-10",
+      "salary": 47000
+    },
+    {
+      "id": "e5h6",
+      "username": "sarahlee",
+      "mobile": "7766554433",
+      "email": "sarahlee@email.com",
+      "dateofbirth": "1997-09-05",
+      "salary": 53000
+    },
+    {
+      "id": "f6i7",
+      "username": "davidking",
+      "mobile": "6655443322",
+      "email": "davidking@email.com",
+      "dateofbirth": "1996-12-18",
+      "salary": 49500
+    },
+    {
+      "id": "h8k9",
+      "username": "robertwong",
+      "mobile": "4433221100",
+      "email": "robertwong@email.com",
+      "dateofbirth": "2000-08-14",
+      "salary": 51000
+    },
+    {
+      "id": "i9l0",
+      "username": "angelamartin",
+      "mobile": "3322110099",
+      "email": "angelamartin@email.com",
+      "dateofbirth": "1999-02-02",
+      "salary": 50000
+    },
+    {
+      "id": "j0m1",
+      "username": "kevinclark",
+      "mobile": "2211009988",
+      "email": "kevinclark@email.com",
+      "dateofbirth": "1997-10-19",
+      "salary": 54000
+    },
+    {
+      "id": "k1n2",
+      "username": "nataliehill",
+      "mobile": "1100998877",
+      "email": "nataliehill@email.com",
+      "dateofbirth": "1996-04-23",
+      "salary": 48000
+    },
+    {
+      "id": "l2o3",
+      "username": "brianadams",
+      "mobile": "1099887766",
+      "email": "brianadams@email.com",
+      "dateofbirth": "1998-12-12",
+      "salary": 50500
+    },
+    {
+      "id": "m3p4",
+      "username": "sophiabaker",
+      "mobile": "9988776654",
+      "email": "sophiabaker@email.com",
+      "dateofbirth": "2001-06-08",
+      "salary": 51500
+    },
+    {
+      "id": "n4q5",
+      "username": "danielturner",
+      "mobile": "8877665543",
+      "email": "danielturner@email.com",
+      "dateofbirth": "1995-03-29",
+      "salary": 49000
+    },
+    {
+      "id": "o5r6",
+      "username": "oliviascott",
+      "mobile": "7766554432",
+      "email": "oliviascott@email.com",
+      "dateofbirth": "1997-07-17",
+      "salary": 52500
+    },
+    {
+      "id": "p6s7",
+      "username": "liamyoung",
+      "mobile": "6655443321",
+      "email": "liamyoung@email.com",
+      "dateofbirth": "1999-11-03",
+      "salary": 50000
+    },
+    {
+      "id": "q7t8",
+      "username": "chloewilson",
+      "mobile": "5544332210",
+      "email": "chloewilson@email.com",
+      "dateofbirth": "2000-05-21",
+      "salary": 53000
+    },
+    {
+      "id": "r8u9",
+      "username": "ethanmoore",
+      "mobile": "4433221109",
+      "email": "ethanmoore@email.com",
+      "dateofbirth": "1998-09-09",
+      "salary": 49500
+    },
+    {
+      "id": "s9v0",
+      "username": "madisonreed",
+      "mobile": "3322110098",
+      "email": "madisonreed@email.com",
+      "dateofbirth": "1996-01-25",
+      "salary": 52000
+    },
+    {
+      "id": "t0w1",
+      "username": "lucasward",
+      "mobile": "2211009977",
+      "email": "lucasward@email.com",
+      "dateofbirth": "1997-08-13",
+      "salary": 51000
+    },
+    {
+      "id": "u1x2",
+      "username": "gracehall",
+      "mobile": "1100998866",
+      "email": "gracehall@email.com",
+      "dateofbirth": "1995-12-31",
+      "salary": 50000
+    },
+    {
+      "id": "v2y3",
+      "username": "jacksonlee",
+      "mobile": "1099887755",
+      "email": "jacksonlee@email.com",
+      "dateofbirth": "1999-04-16",
+      "salary": 54000
+    },
+    {
+      "username": "zoeclark",
+      "mobile": "9988776644",
+      "email": "zoeclark@email.com",
+      "dateofbirth": "2001-02-28",
+      "salary": 43000,
+      "id": "w3z4"
+    },
+    {
+      "id": "x4a5",
+      "username": "henryevans",
+      "mobile": "8877665533",
+      "email": "henryevans@email.com",
+      "dateofbirth": "1998-06-11",
+      "salary": 50500
+    },
+    {
+      "id": "y5b6",
+      "username": "ellamorris",
+      "mobile": "7766554422",
+      "email": "ellamorris@email.com",
+      "dateofbirth": "1997-03-07",
+      "salary": 51500
+    },
+    {
+      "id": "z6c7",
+      "username": "masoncooper",
+      "mobile": "6655443311",
+      "email": "masoncooper@email.com",
+      "dateofbirth": "1996-11-20",
+      "salary": 49000
+    },
+    {
+      "id": "a7d8",
+      "username": "averybell",
+      "mobile": "5544332200",
+      "email": "averybell@email.com",
+      "dateofbirth": "1995-05-02",
+      "salary": 52500
+    },
+    {
+      "id": "b8e9",
+      "username": "scarlettross",
+      "mobile": "4433221199",
+      "email": "scarlettross@email.com",
+      "dateofbirth": "1999-10-26",
+      "salary": 50000
+    },
+    {
+      "id": "c9f0",
+      "username": "benjaminprice",
+      "mobile": "3322110088",
+      "email": "benjaminprice@email.com",
+      "dateofbirth": "2000-12-15",
+      "salary": 53000
+    }
+  ]
+}
